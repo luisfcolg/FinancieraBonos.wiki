@@ -1,1 +1,2 @@
-Tecnologías
+Lenguaje de programación
+* Python
