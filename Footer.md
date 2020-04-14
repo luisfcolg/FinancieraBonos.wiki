@@ -1,2 +1,0 @@
-Ingeniería de Software
-Universidad Panamericana campus Aguascalientes
