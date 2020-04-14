@@ -5,3 +5,6 @@ Frontend
 * HTML
 * JavaScript
 * CSS
+
+Almacenamiento
+* MySQL
