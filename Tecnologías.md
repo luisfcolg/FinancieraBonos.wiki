@@ -6,6 +6,7 @@ Librerías
 
 Frontend
 * HTML
+* Bootstrap
 * JavaScript
 * CSS
 
