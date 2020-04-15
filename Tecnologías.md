@@ -1,4 +1,4 @@
-Backend
+Lenguaje de programación
 * Python
 
 Frontend
