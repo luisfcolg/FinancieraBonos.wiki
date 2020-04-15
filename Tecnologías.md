@@ -1,6 +1,9 @@
 Backend
 * Python
 
+Librerías
+* Flask
+
 Frontend
 * HTML
 * JavaScript
